@@ -1,6 +1,4 @@
-You may find the latest release for the Claimit utility here.
-
-Any changes, notes or errata will also be displayed here.
+Any changes, notes or errata will be displayed here.
 
 [Latest Releases](https://github.com/ukdtom/ClaimIt/releases/tag/V1.0.0.0)
 
