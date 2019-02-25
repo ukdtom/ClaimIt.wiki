@@ -15,7 +15,7 @@ After entering the required details, click on the ClaimIt button.
 
 If running this directly on the server or on a remote server, it is recommended that you use `127.0.0.1` as the IP address.
 
-**Note:** If running the Windows .exe, then the .Net 4.5 runtime is required. You may be prompted to install the .Net runtime before you are able to run the claimpms.exe file.
+**Note:** If running the Windows .exe, then the .Net 4.5 runtime is required. You may be prompted to install the .Net runtime before you are able to run the claimIt.exe file.
 
 **Note:** If you receive a 401 error message (as shown in the image above), this may be due to your server being already claimed.
 
