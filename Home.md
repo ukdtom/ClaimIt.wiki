@@ -1,18 +1,21 @@
 Welcome to the ClaimIt wiki!
 
-This is intended for people that installs a new Plex Media Server, but is unable to claim it, or in a browser is meet with a message saying: "Looking for servers..."
+This is intended for people who install a new Plex Media Server, but are unable to claim it, or who are met with a message saying: "Looking for servers..."
 
-If this is happening to you, then please go here:
+If this is happening to you, then please go here to download the latest release:
 
-[Latest Release](https://github.com/ukdtom/ClaimIt/releases/latest)
+[Latest Releases](https://github.com/ukdtom/ClaimIt/releases/latest)
 
-Use the .sh script, if running this on a Linux or Mac based OS, and the exe file if running on Windows
+Use the claimpms.sh script, if your server is running on a Linux or Mac based OS.
 
-If running this directly on the server, recommended, then use `127.0.0.1` as the IP address when prompted
+Use the .exe file if your server is running on Windows.
 
-Note that if on Windows, then .Net4 is req.
+---
 
-This was made by:
+The claimpms script and Windows .exe were written/programmed by:
 
 * dane22, a Plex community member
 * Mark Walker/ZiGGiMoN, a Plex hobbyist
+
+The Wiki was written by:
+* trumpy81, a Plex community member
