@@ -6,9 +6,9 @@ If this is happening to you, then please go here to download the latest release:
 
 [Latest Releases](https://github.com/ukdtom/ClaimIt/releases/latest)
 
-Use the claimpms.sh script, if your server is running on a Linux or Mac based OS.
+Download the claimpms.sh script, if your Plex Media Server is running on a Linux or Mac based OS.
 
-Use the .exe file if your server is running on Windows.
+Download the .exe file if your Plex Media Server is running on Windows.
 
 ---
 
