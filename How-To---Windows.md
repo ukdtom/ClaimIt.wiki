@@ -1,3 +1,5 @@
+[Latest Releases](https://github.com/ukdtom/ClaimIt/releases/tag/V1.0.0.0)
+
 After downloading the ClaimIt.exe for Windows, locate the file on your system and then double click on it to open the program.
 
 You should be greeted with a window as shown in the following image.
