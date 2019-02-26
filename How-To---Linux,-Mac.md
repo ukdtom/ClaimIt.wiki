@@ -2,8 +2,6 @@ Download the claimpms.sh file to your Mac or Linux machine.
 
 Open Terminal and then **cd** to the location of the file on your system.
 
-EG: cd Downloads
-
 Then enter the following command:
 
 chmod 755 claimpms.sh
@@ -15,6 +13,14 @@ Next, run the command using:
 The following should appear in your Terminal window:
 
 ![](https://github.com/ukdtom/ClaimIt/blob/master/Wiki/Mac%2C%20Linux/claimpms.sh.png)
+
+Then enter the following details as requested:
+
+1. plex.tv login name - enter your Plex account login name here.
+2. plex.tv password - enter your Plex account password here.
+3. plex.tv password repeated - re-enter your Plex account password here.
+4. IP address of your Plex Media Server - enter your Plex Media Server's IP address here.
+
 
 
 
