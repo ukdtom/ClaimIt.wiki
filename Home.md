@@ -1,6 +1,6 @@
 ## Welcome to the ClaimIt wiki!
 
-This is intended for people who install a new Plex Media Server, but are unable to claim it, or who are met with a message that states: "Looking for servers..."
+This is intended for people who install or update a new Plex Media Server, but are unable to claim it, or who are met with a message that states: "Looking for servers..."
 
 If this is happening to you, then please go here to download the latest release:
 
