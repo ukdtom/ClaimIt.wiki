@@ -4,7 +4,7 @@ This is intended for people who install or update Plex Media Server, but are una
 
 If this is happening to you, then please go here to download the latest release:
 
-[Latest Releases](https://github.com/ukdtom/ClaimIt/releases/latest)
+[Latest Releases](https://github.com/ukdtom/ClaimIt/releases/latest)    **<----- LOOK HERE**
 
 Download the claimpms.sh script, if your Plex Media Server is running on a Linux or Mac based OS. Please refer to the [How To Linux, Mac](https://github.com/ukdtom/ClaimIt/wiki/How-To---Linux,-Mac) page for details on using the script.
 
