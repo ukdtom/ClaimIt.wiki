@@ -23,7 +23,7 @@ Then enter the following details as requested:
 
 After entering the IP address of your Plex Media Server and pressing Enter, the script will run.
 
-**Note:** If your Plex Media Server is on a remote machine then you must run the claimpms.sh file on that machine and enter an IP address of 127.0.0.1.
+**Note:** If your Plex Media Server is on a remote machine then you must run the claimpms.sh file on that machine and enter an IP address of 127.0.0.1. You may also use this IP Address for your local Plex Media Server.
 
 **Note:** If you receive a 401 error message, this may be due to your server being already claimed.
 
