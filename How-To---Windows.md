@@ -9,7 +9,7 @@ To use the program type in the following details:
 1. plex.tv login name - enter your Plex account login name here.
 2. plex.tv password - enter your Plex account password here.
 3. plex.tv password repeated - re-enter your Plex account password here.
-4. IP address of your plex media server - enter your Plex Media Server's IP address here.
+4. IP address of your Plex Media Server - enter your Plex Media Server's IP address here.
 
 After entering the required details, click on the ClaimIt button.
 
