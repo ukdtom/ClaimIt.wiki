@@ -14,7 +14,7 @@ Next, run the command using:
 
 The following should appear in your Terminal window:
 
-https://github.com/ukdtom/ClaimIt/blob/master/Wiki/Mac%2C%20Linux/claimpms.sh.png
+![](https://github.com/ukdtom/ClaimIt/blob/master/Wiki/Mac%2C%20Linux/claimpms.sh.png)
 
 
 
