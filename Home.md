@@ -12,7 +12,7 @@ Download the .exe file if your Plex Media Server is running on Windows.
 
 ---
 
-The claimpms script and Windows .exe were written/programmed by:
+The claimIt script and Windows .exe were written/programmed by:
 
 * dane22, a Plex community member
 * Mark Walker/ZiGGiMoN, a Plex hobbyist
