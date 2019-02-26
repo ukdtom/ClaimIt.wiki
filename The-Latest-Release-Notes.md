@@ -5,3 +5,5 @@ Any changes, notes or errata will be displayed here.
 Changelog:
 
 Release V1.0.0.0
+
+Initial release of the script and executable files.
