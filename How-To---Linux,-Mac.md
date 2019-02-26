@@ -4,11 +4,11 @@ Open Terminal and then **cd** to the location of the file on your system.
 
 Then enter the following command:
 
-chmod 755 claimpms.sh
+`chmod 755 claimpms.sh`
 
 Next, run the command using:
 
-./claimpms.sh
+`./claimpms.sh`
 
 The following should appear in your Terminal window:
 
@@ -21,8 +21,7 @@ Then enter the following details as requested:
 3. plex.tv password repeated - re-enter your Plex account password here.
 4. IP address of your Plex Media Server - enter your Plex Media Server's IP address here.
 
-
-
+After entering the IP address of your Plex Media Server and pressing Enter, the script will run.
 
 **Note:** If you receive a 401 error message (as shown in the image above), this may be due to your server being already claimed.
 
