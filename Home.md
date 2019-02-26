@@ -1,4 +1,4 @@
-## Welcome to the ClaimIt wiki!
+## Welcome to the ClaimIt Wiki!
 
 This is intended for people who install or update Plex Media Server, but are unable to claim it, or who are met with a message that states: "Looking for servers..."
 
