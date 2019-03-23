@@ -27,7 +27,7 @@ After entering the IP address of your Plex Media Server and pressing Enter, the 
 
 **Note:** Your IP Address should look something like this 192.168.0.22. There is no need to add the Plex port number to the IP address EG: 192.168.0.22:32400.
 
-**Note:** If your Plex Media Server is on a remote machine then you must run the claimpms.sh file on that machine and enter an IP address of 127.0.0.1. You may also use this IP Address for your local Plex Media Server.
+**Note:** If your Plex Media Server is on a remote machine than the machine running the script, you should use the IP Address of the machine running the PMS. If you are running the script directly on the PMS server itself, then enter an IP address of 127.0.0.1.
 
 **Note:** If you receive a 401 error message, this may be due to your server being already claimed.
 
