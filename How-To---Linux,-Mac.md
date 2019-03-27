@@ -6,11 +6,11 @@ Open Terminal and then **cd** to the location of the file on your system.
 
 Then enter the following command:
 
-`chmod 755 claimpms.sh`
+# `chmod 755 claimpms.sh`
 
 Next, run the script file using:
 
-`./claimpms.sh`
+# `./claimpms.sh`
 
 The following should appear in your Terminal window:
 
