@@ -6,7 +6,7 @@ Error 401 means access denied, and is most likely shown due to either the server
 
 ## Already claimed
 
-To see if your server is already claimed, you need follow this:
+To see if your server is already claimed, you need to follow this:
 https://support.plex.tv/articles/204281528-why-am-i-locked-out-of-server-settings-and-how-do-i-get-in/
 
 ## IP Address allowed to claim
