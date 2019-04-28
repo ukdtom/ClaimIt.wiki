@@ -9,7 +9,7 @@ Error 401 means access denied, and is most likely shown due to either the server
 To see if your server is already claimed, you need to follow this:
 https://support.plex.tv/articles/204281528-why-am-i-locked-out-of-server-settings-and-how-do-i-get-in/
 
-## IP Address allowed to claim
+### IP Address allowed to claim
 
 Plex will only allow you to claim a server, if you are using what is known as [Private Address Space](https://en.wikipedia.org/wiki/Private_network) for both your server and your workstation.
 After the Claim, you can access from everywhere.
