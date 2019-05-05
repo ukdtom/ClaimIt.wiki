@@ -12,6 +12,9 @@ Next, run the script file using:
 
 Remember, in Linux character case and spaces are very important!
 
+**NOTE**
+If running Ubuntu or Debian, type `bash claimpms.sh` instead, since those two distro haven't got bash as their default
+
 The following should appear in your Terminal window:
 
 ![](https://github.com/ukdtom/ClaimIt/blob/master/Wiki/Mac-Linux/claimpms.sh.png)
