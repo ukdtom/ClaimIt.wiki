@@ -1,4 +1,12 @@
 ## Welcome to the ClaimIt Wiki!
+[![GitHub issues](https://img.shields.io/github/issues/ukdtom/ClaimIt.svg?style=flat)](https://github.com/ukdtom/ClaimIt/issues)
+[![Release](https://img.shields.io/github/release/ukdtom/ClaimIt.svg?style=flat)](https://github.com/ukdtom/ClaimIt/releases/latest)
+[![Download latest release](https://img.shields.io/github/downloads/ukdtom/ClaimIt/latest/total.svg)](https://github.com/ukdtom/ClaimIt/releases/latest)
+[![Download total](https://img.shields.io/github/downloads/ukdtom/ClaimIt/total.svg)](https://github.com/ukdtom/ClaimIt/releases)
+[![master](https://img.shields.io/badge/master-stable-green.svg?maxAge=2592000)]()
+![Maintenance](https://img.shields.io/badge/Maintained-Yes-green.svg)
+
+***
 
 This is intended for people who install or update Plex Media Server, but are unable to claim it, or who are met with a message that states: "Looking for servers..."
 
