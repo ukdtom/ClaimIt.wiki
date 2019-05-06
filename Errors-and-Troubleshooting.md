@@ -2,7 +2,7 @@
 
 ## IP Address
 
-In order to claim a Plex Media Server (PMS), both the server itself, as well as the workstation trying to claim it, must be on the same subnet, as well as on a [Private Network](https://en.wikipedia.org/wiki/Private_network)
+In order to claim a Plex Media Server (PMS), both the server itself, as well as the workstation or NAS trying to claim it, must be on the same subnet, as well as on a [Private Network](https://en.wikipedia.org/wiki/Private_network)
 
 This means, that both your PMS as well as the workstation it is running on, must have an IP Address within the following ranges:
 
