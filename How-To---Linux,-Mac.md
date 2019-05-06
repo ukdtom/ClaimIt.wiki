@@ -34,6 +34,6 @@ After entering the IP address of your Plex Media Server and pressing Enter, the 
 
 **Note:** If you receive a 401 error message. This usually means that your server has already been claimed.
 
-**Note:** If you recieve any other error message, then please see the [Troubleshooting](https://github.com/ukdtom/ClaimIt/Troubleshooting) page.
+**Note:** If you recieve any other error message, then please see the [Troubleshooting](https://github.com/ukdtom/ClaimIt/wiki/Troubleshooting) page.
 
 PMS = Plex Media Server
