@@ -20,8 +20,6 @@ If all of your devices start with the same IP address, then it means that all of
 
 If for example, you had one device with an IP address of 192.168.1.22 and all other devices in your network had an IP address of 192.168.0.x, then that one device is NOT on the same subnet.
 
-And remember, the authors of **ClaimIT** and **Plex**, are **NOT** responsible for the health and configuration of your network.
-
 ## Error Messages
 
 1. 401 - this usually means your server is already claimed or it may signify that your current IP address does not comply with the requirements outlined above. You should double check your IP address and if needed, reboot your modem/router etc.
@@ -33,6 +31,8 @@ If your network is unable to properly communicate with the WWW then you cannot e
 You need to make sure that your workstation can communicate on all IP addresses and ports and not just some of them. This is not an easy task and unfortunately, there a few tests available to verify that all connections are indeed functioning.
 
 At best, the most you can do is to reboot your modem/router and all devices connected to it, including any wireless devices. This ensures that your DNS cache is refreshed and hopefully, free from errors.
+
+And remember, the authors of **ClaimIT** and **Plex**, are **NOT** responsible for the health and configuration of your network.
 
 ## Additional Error Messages
 
