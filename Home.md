@@ -22,13 +22,3 @@ Download the .exe file if your Plex Media Server is running on Windows. Please r
 ## **NOTE**
 
 If your Plex Media Server (PMS) is **NOT** using a [Private Address Space](https://en.wikipedia.org/wiki/Private_network) Ip Address, you must run this locally on the server, and when prompted, use 127.0.0.1 as the IP-Address
-
----
-
-The claimIt script and Windows .exe were written/programmed by:
-
-* dane22, a Plex community member
-* Mark Walker/ZiGGiMoN, a Plex hobbyist
-
-The Wiki was written by:
-* trumpy81, a Plex community member
