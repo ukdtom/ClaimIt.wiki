@@ -20,7 +20,7 @@ If all of your devices start with the same IP address, then it means that all of
 
 If for example, you had one device with an IP address of 192.168.1.22 and all other devices in your network had an IP address of 192.168.0.x, then that one device is NOT on the same subnet.
 
-And remember, the authors of ClaimIT and Plex, are NOT responsible for the health and configuration of your network.
+**And remember, the authors of ClaimIT and Plex, are NOT responsible for the health and configuration of your network.**
 
 ## Error Messages
 
