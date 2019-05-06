@@ -2,7 +2,7 @@
 
 ## IP Address
 
-In order to claim a Plex Media Server (PMS), both the server itself, as well as the workstation trying to claim it, must be on the same sub net, as well as on a [Private Network](https://en.wikipedia.org/wiki/Private_network)
+In order to claim a Plex Media Server (PMS), both the server itself, as well as the workstation trying to claim it, must be on the same subnet, as well as on a [Private Network](https://en.wikipedia.org/wiki/Private_network)
 
 This means, that both your PMS as well as the workstation it is running on, must have an IP Address within the following ranges:
 
@@ -11,6 +11,14 @@ This means, that both your PMS as well as the workstation it is running on, must
 * 192.168.0.0 – 192.168.255.255	
 
 If your IP Address does not fall within the above address ranges, or you are running IPv6, then you **MUST** run ClaimIT on the PMS server itself and use **127.0.0.1** as the IP Address, when prompted.
+
+**Subnet**
+
+If you access your router settings using EG: 192.168.0.1, then all devices in your network must have an IP Address that starts with 192.168.0.x, where x is a different number for each device.
+
+If the all of your devices start with the same IP address then it means that all of your devices are on the same subnet.
+
+If for example, you had one device with an IP address of 192.168.1.22 and all other devices in your network had an IP address of 192.168.0.x, then that one device is NOT on the same subnet.
 
 ## Error Messages
 
