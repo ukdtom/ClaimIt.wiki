@@ -1,6 +1,6 @@
 # NOTE
 
-Currently, the ClaimIt project supports IP V4 addresses only!
+**The ClaimIt project currently supports IPv4 addresses only!**
 
 # Requirement
 
