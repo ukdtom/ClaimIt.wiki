@@ -12,3 +12,7 @@ This means, that both your PMS as well as the workstation it is running on, must
 
 If your IP Address does not fall within the above address ranges, or you are running IPv6, then you **MUST** run ClaimIT on the PMS server itself and use **127.0.0.1** as the IP Address, when prompted.
 
+# Error Messages
+
+1. 401 this usually means your server is already claimed or it may signify that your current IP address does not comply with the requirements outlined above.
+
