@@ -26,4 +26,4 @@ At best, the most you can do is to reboot your modem/router and all devices conn
 
 ## Additional Error Messages
 
-If you receive an error message that is not listed here, then please visit  and submit an issue, thanks.
+If you receive an error message that is not listed here, then please visit [ClaimIt Issues](https://github.com/ukdtom/ClaimIt/issues) and submit an issue, thanks.
