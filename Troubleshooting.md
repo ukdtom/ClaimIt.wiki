@@ -1,6 +1,6 @@
 **Note: The ClaimIt project currently supports IPv4 addresses only!**
 
-# Requirement
+# IP Address
 
 In order to claim a Plex Media Server (PMS), both the server itself, as well as the workstation trying to claim it, must be on the same sub net, as well as on a [Private Network](https://en.wikipedia.org/wiki/Private_network)
 
@@ -14,5 +14,16 @@ If your IP Address does not fall within the above address ranges, or you are run
 
 # Error Messages
 
-1. 401 this usually means your server is already claimed or it may signify that your current IP address does not comply with the requirements outlined above.
+1. 401 - this usually means your server is already claimed or it may signify that your current IP address does not comply with the requirements outlined above.
 
+# General Networking
+
+If your network is unable to properly communicate with the WWW then you cannot expect PMS to function correctly. There are many facets to networking and having a working connection on one device is NOT an indicator of a fully working network connection.
+
+You need to make sure that your workstation can communicate on all IP addresses and ports and not just some of them. This is not an easy task and unfortunately, there a few tests available to verify that all connections are indeed functioning.
+
+At best, the most you can do is to reboot your modem/router and all devices connected to it, including any wireless devices. This ensures that your DNS cache is refreshed and hopefully, free from errors.
+
+# Additional Error Messages
+
+If you receive an error message that is not listed here, then please visit  and submit an issue, thanks.
