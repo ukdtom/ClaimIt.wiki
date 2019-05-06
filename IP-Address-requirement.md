@@ -10,5 +10,5 @@ This means, that both your PMS as well as the workstation it is running on, must
 * 172.16.0.0 – 172.31.255.255
 * 192.168.0.0 – 192.168.255.255	
 
-If your IP Address does not fall within the above address range or you are running IPv6, then you **MUST** run ClaimIT on the PMS server itself and use **127.0.0.1** as the IP Address, when prompted.
+If your IP Address does not fall within the above address ranges, or you are running IPv6, then you **MUST** run ClaimIT on the PMS server itself and use **127.0.0.1** as the IP Address, when prompted.
 
