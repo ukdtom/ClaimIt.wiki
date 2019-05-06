@@ -32,6 +32,8 @@ After entering the IP address of your Plex Media Server and pressing Enter, the 
 
 **Note:** If your Plex Media Server is on a remote machine, you should use the local IP Address of the machine running PMS. When running the script directly on the PMS server itself, enter an IP address of 127.0.0.1.
 
+**Note:** If you receive a 401 error message. This usually means that your server has already been claimed.
+
 **Note:** If you recieve any other error message, then please submit an issue here: [ClaimIt Issues](https://github.com/ukdtom/ClaimIt/issues)
 
 PMS = Plex Media Server
