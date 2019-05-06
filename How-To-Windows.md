@@ -23,4 +23,4 @@ After entering the required details, click on the ClaimIt button.
 
 **Note:** If you receive a 401 error message (as shown in the image above), this may be due to your server being already claimed.
 
-**Note:** If you recieve any other error message, then please see the [Troubleshooting](https://github.com/ukdtom/ClaimIt/wiki/Troubleshooting) page.
+**Note:** If you recieve any other error message, then please see the [Errors and Troubleshooting](https://github.com/ukdtom/ClaimIt/wiki/Errors-and-Troubleshooting) page.
