@@ -20,6 +20,8 @@ If all of your devices start with the same IP address, then it means that all of
 
 If for example, you had one device with an IP address of 192.168.1.22 and all other devices in your network had an IP address of 192.168.0.x, then that one device is NOT on the same subnet.
 
+And remember, the authors of ClaimIT and Plex, are NOT responsible for the health and configuration of your network.
+
 ## Error Messages
 
 1. 401 - this usually means your server is already claimed or it may signify that your current IP address does not comply with the requirements outlined above. You should double check your IP address and if needed, reboot your modem/router etc.
