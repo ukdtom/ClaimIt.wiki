@@ -17,6 +17,8 @@ After entering the required details, click on the ClaimIt button.
 
 **Note:** Your IP Address should look something like this 192.168.0.22. There is no need to add the Plex port number to the IP address EG: 192.168.0.22:32400.
 
+Also note that if you are claiming PMS on a NAS, you must enter the IP Address of the NAS and not your PC IP Address.
+
 **Note:** If running this on the PMS server itself, it is recommended that you use `127.0.0.1` as the IP address.
 
 **Note:** If running the Windows .exe, then the .Net 4.5 runtime is required. You may be prompted to install the .Net runtime before you are able to run the claimIt.exe file.
