@@ -14,7 +14,7 @@ If your IP Address does not fall within the above address ranges, or you are run
 
 ## Error Messages
 
-1. 401 - this usually means your server is already claimed or it may signify that your current IP address does not comply with the requirements outlined above.
+1. 401 - this usually means your server is already claimed or it may signify that your current IP address does not comply with the requirements outlined above. You should double check your IP address and if needed, reboot your modem/router etc.
 
 ## General Networking
 
