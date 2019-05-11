@@ -23,8 +23,9 @@ If for example, you had one device with an IP address of 192.168.1.22 and all ot
 ## Error Messages
 
 ### 401
-1. this usually means your server is already claimed or it may signify that your current IP address does not comply with the requirements outlined above. You should double check your IP address and if needed, reboot your modem/router etc.
-2. We failed to authenticate towards plex.tv - this generally means that your network is unable to successfully communicate with plex.tv or you have incorrectly entered your username or password. Check your IP address and if needed, reboot your modem/router etc.
+1. this usually means your server is already claimed, so see: https://support.plex.tv/articles/204281528-why-am-i-locked-out-of-server-settings-and-how-do-i-get-in/
+2. or it may signify that your current IP address does not comply with the requirements outlined above. You should double check your IP address and if needed, reboot your modem/router etc.
+3. We failed to authenticate towards plex.tv - this generally means that your network is unable to successfully communicate with plex.tv or you have incorrectly entered your username or password. Check your IP address and if needed, reboot your modem/router etc.
 
 ## General Networking
 
