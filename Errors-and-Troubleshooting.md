@@ -31,6 +31,7 @@ If for example, you had one device with an IP address of 192.168.1.22 and all ot
 This means that your PMS had an internal error, and is most likely caused by:
 1. You edited your `Preferences.xml` file, but made an error doing so, so restore your backup of the file, and try again. (Remember rights and owner after editing the file)
 2. Bad PMS install, so reinstall
+3. PMS can't access the internet. On the box itself, try `ping ping-test.net` and if that fails, either acces to the internet, or DNS isn't working on your PMS box
 
 ## General Networking
 
