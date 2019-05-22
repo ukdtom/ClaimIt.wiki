@@ -12,8 +12,11 @@ Next, run the script file using:
 
 Remember, in Linux character case and spaces are very important!
 
-**NOTE:**
-If running **Ubuntu** or **Debian**, type `bash claimpms.sh` instead, since those two distro's do not have bash as their default shell.
+Also, when you enter a command and then press the enter key, you will often not seeing anything happen except the cursor will move to the next line. This is normal and it means that the command was successful.
+
+If however, you see a message of some sort, then it usually means there was an error. The message should alert you to the problem. If not, you can always ask in the forums, what the error message means.
+
+**NOTE:** If running **Ubuntu** or **Debian**, type `bash claimpms.sh` instead, since those two distro's do not have bash as their default shell.
 
 The following should appear in your Terminal window:
 
