@@ -40,4 +40,4 @@ If however, you see a message of some sort, then it usually means there was an e
 
 **Note:** If you recieve any other error message, then please see the [Errors and Troubleshooting](https://github.com/ukdtom/ClaimIt/wiki/Errors-and-Troubleshooting) page.
 
-PMS = Plex Media Server
+**PMS** = Plex Media Server
