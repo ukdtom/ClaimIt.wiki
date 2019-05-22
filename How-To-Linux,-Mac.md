@@ -24,9 +24,9 @@ After entering the IP address of your Plex Media Server and pressing Enter, the 
 
 **Note:** In Linux/BSD (Mac) character case and spaces are very important!
 
-Also, when you enter a command and then press the enter key, you will often not seeing anything happen except the cursor will move to the next line. This is normal and it means that the command was successful.
+Also, when you enter a command and then press the enter key, you will often not see anything happen except the cursor will move to the next line. This is normal and it means that the command was successful.
 
-If however, you see a message of some sort, then it usually means there was an error. The message should alert you to the problem. If not, you can always ask in the forums, what the error message means.
+If however, you see a message of some sort, then it may mean there was an error. The message should alert you to the problem. If not, you can always ask in the forums, what the error message means.
 
 **Note:** If running **Ubuntu** or **Debian**, type `bash claimpms.sh` instead of `./claimpms.sh`, since these two distro's do not have bash as their default shell.
 
