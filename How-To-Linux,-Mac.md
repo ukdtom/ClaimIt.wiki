@@ -6,7 +6,7 @@ Then enter the following command:
 
 #### `chmod 755 claimpms.sh`
 
-Next, run the script file using:
+Next, run the script file using this command:
 
 #### `./claimpms.sh`
 
