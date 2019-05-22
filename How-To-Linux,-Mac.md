@@ -10,7 +10,7 @@ Next, run the script file using:
 
 #### `./claimpms.sh`
 
-Remember, in Linux character case and spaces are very important!
+Remember, in Linux/BSD (Mac) character case and spaces are very important!
 
 Also, when you enter a command and then press the enter key, you will often not seeing anything happen except the cursor will move to the next line. This is normal and it means that the command was successful.
 
