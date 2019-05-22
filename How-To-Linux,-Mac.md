@@ -28,6 +28,8 @@ Then enter the following details as requested:
 
 After entering the IP address of your Plex Media Server and pressing Enter, the script will run.
 
+---
+
 **Note:** In Linux/BSD (Mac) character case and spaces are very important!
 
 Also, when you enter a command and then press the enter key, you will often not see anything happen except the cursor will move to the next line. This is normal and it means that the command was successful.
