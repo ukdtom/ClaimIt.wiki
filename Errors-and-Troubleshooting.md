@@ -42,7 +42,7 @@ You need to make sure that your workstation or NAS can communicate on all IP add
 
 At best, the most you can do is to reboot your modem/router and all devices connected to it, including any wireless devices. This ensures that your DNS cache is refreshed and hopefully, free from errors.
 
-And remember, the authors of **ClaimIT** and **Plex**, are **NOT** responsible for the health and configuration of your network.
+And remember, the authors of **ClaimIt** and **Plex**, are **NOT** responsible for the health and configuration of your network.
 
 ## Additional Error Messages
 
