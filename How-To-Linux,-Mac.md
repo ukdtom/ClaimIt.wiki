@@ -28,7 +28,7 @@ Also, when you enter a command and then press the enter key, you will often not 
 
 If however, you see a message of some sort, then it usually means there was an error. The message should alert you to the problem. If not, you can always ask in the forums, what the error message means.
 
-**Note:** If running **Ubuntu** or **Debian**, type `bash claimpms.sh` instead, since those two distro's do not have bash as their default shell.
+**Note:** If running **Ubuntu** or **Debian**, type `bash claimpms.sh` instead of `./claimpms.sh`, since these two distro's do not have bash as their default shell.
 
 **Note:** Your IP Address should look something like this 192.168.0.22. There is no need to add the Plex port number to the IP address EG: 192.168.0.22:32400.
 
