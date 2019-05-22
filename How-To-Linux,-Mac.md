@@ -1,6 +1,6 @@
 Download the claimpms.sh file to your Mac or Linux machine from [Latest Releases](https://github.com/ukdtom/ClaimIt/releases/latest).
 
-Open Terminal and then **cd** to the location of the file on your system.
+Open Terminal and then **cd** to the location of the file on your system. EG: If using a Mac and you downloaded the file to the Downloads folder, then use `cd Downloads` as shown in the image below.
 
 Then enter the following command:
 
@@ -9,6 +9,8 @@ Then enter the following command:
 Next, run the script file using:
 
 #### `./claimpms.sh`
+
+![](https://github.com/ukdtom/ClaimIt/blob/master/Wiki/Mac-Linux/actions.png)
 
 Remember, in Linux/BSD (Mac) character case and spaces are very important!
 
