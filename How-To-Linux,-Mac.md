@@ -10,19 +10,9 @@ Next, run the script file using:
 
 #### `./claimpms.sh`
 
-![](https://github.com/ukdtom/ClaimIt/blob/master/Wiki/Mac-Linux/actions.png)
-
-Remember, in Linux/BSD (Mac) character case and spaces are very important!
-
-Also, when you enter a command and then press the enter key, you will often not seeing anything happen except the cursor will move to the next line. This is normal and it means that the command was successful.
-
-If however, you see a message of some sort, then it usually means there was an error. The message should alert you to the problem. If not, you can always ask in the forums, what the error message means.
-
-**NOTE:** If running **Ubuntu** or **Debian**, type `bash claimpms.sh` instead, since those two distro's do not have bash as their default shell.
-
 The following should appear in your Terminal window:
 
-![](https://github.com/ukdtom/ClaimIt/blob/master/Wiki/Mac-Linux/claimpms.sh.png)
+![](https://github.com/ukdtom/ClaimIt/blob/master/Wiki/Mac-Linux/actions.png)
 
 Then enter the following details as requested:
 
@@ -32,6 +22,14 @@ Then enter the following details as requested:
 4. IP address of your Plex Media Server - enter your Plex Media Server's IP address here.
 
 After entering the IP address of your Plex Media Server and pressing Enter, the script will run.
+
+**Note:** In Linux/BSD (Mac) character case and spaces are very important!
+
+Also, when you enter a command and then press the enter key, you will often not seeing anything happen except the cursor will move to the next line. This is normal and it means that the command was successful.
+
+If however, you see a message of some sort, then it usually means there was an error. The message should alert you to the problem. If not, you can always ask in the forums, what the error message means.
+
+**NOTE:** If running **Ubuntu** or **Debian**, type `bash claimpms.sh` instead, since those two distro's do not have bash as their default shell.
 
 **Note:** Your IP Address should look something like this 192.168.0.22. There is no need to add the Plex port number to the IP address EG: 192.168.0.22:32400.
 
