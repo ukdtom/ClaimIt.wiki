@@ -14,11 +14,11 @@ If this is happening to you, then please go here to download the latest release:
 
 [Latest Releases](https://github.com/ukdtom/ClaimIt/releases/latest)    **<----- LOOK HERE**
 
-Download the claimpms.sh script, if your Plex Media Server is running on a Linux or Mac based OS. Please refer to the [How To Linux, Mac](https://github.com/ukdtom/ClaimIt/wiki/How-To-Linux,-Mac) page for details on using the script.
+Download the claimpms.sh script file if your Plex Media Server is running on a Linux or Mac based OS. Please refer to the [How To Linux, Mac](https://github.com/ukdtom/ClaimIt/wiki/How-To-Linux,-Mac) page for details on using the script.
 
 Download the ClaimIt.exe file if your Plex Media Server is running on Windows. Please refer to the [How To Windows](https://github.com/ukdtom/ClaimIt/wiki/How-To-Windows) page for details on running the executable.
 
 
-## **Note**
+#### **Note**
 
 If your Plex Media Server (PMS) is **NOT** using a [Private Address Space](https://en.wikipedia.org/wiki/Private_network) IP Address, you must run this locally on the server and when prompted, use 127.0.0.1 as the IP Address
