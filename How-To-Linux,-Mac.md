@@ -32,9 +32,9 @@ If however, you see a message of some sort, then it may mean there was an error.
 
 **Note:** If running **Ubuntu** or **Debian**, type `bash claimpms.sh` instead of `./claimpms.sh`, since these two distro's have bash as their default shell.
 
-**Note:** Your IP Address should look something like this 192.168.0.22. There is no need to add the Plex port number to the IP address EG: 192.168.0.22:32400.
+**Note:** Your IP Address should look something like this `192.168.0.22`. There is no need to add the Plex port number to the IP address. EG: `192.168.0.22:32400`.
 
-**Note:** If your Plex Media Server is on a remote machine, you should use the local IP Address of the machine running PMS. When running the script directly on the PMS server itself, enter an IP address of 127.0.0.1.
+**Note:** If your Plex Media Server is on a remote machine, you should use the local IP Address of the machine running PMS. When running the script directly on the PMS server itself, enter an IP address of `127.0.0.1`.
 
 **Note:** If you are using a Mac or Linux machine to claim PMS running on your NAS, then make sure you enter the IP Address for the NAS and not your Mac or Linux machine.
 
