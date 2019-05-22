@@ -15,11 +15,10 @@ The following should appear in your Terminal window:
 ![](https://github.com/ukdtom/ClaimIt/blob/master/Wiki/Mac-Linux/actions.png)
 
 Then enter the following details as requested:
-
-1. plex.tv username - enter your Plex account login name here.
-2. plex.tv password - enter your Plex account password here.
-3. plex.tv password repeated - re-enter your Plex account password here.
-4. IP address of your Plex Media Server - enter your Plex Media Server's IP address here.
+1. **plex.tv username** - _enter your Plex account login name here_.
+2. **plex.tv password** - _enter your Plex account password here_.
+3. **plex.tv password repeated** - _re-enter your Plex account password here_.
+4. **IP address of your Plex Media Server** - _enter your Plex Media Server's IP address here_.
 
 After entering the IP address of your Plex Media Server and pressing Enter, the script will run.
 
@@ -29,7 +28,7 @@ Also, when you enter a command and then press the enter key, you will often not 
 
 If however, you see a message of some sort, then it usually means there was an error. The message should alert you to the problem. If not, you can always ask in the forums, what the error message means.
 
-**NOTE:** If running **Ubuntu** or **Debian**, type `bash claimpms.sh` instead, since those two distro's do not have bash as their default shell.
+**Note:** If running **Ubuntu** or **Debian**, type `bash claimpms.sh` instead, since those two distro's do not have bash as their default shell.
 
 **Note:** Your IP Address should look something like this 192.168.0.22. There is no need to add the Plex port number to the IP address EG: 192.168.0.22:32400.
 
