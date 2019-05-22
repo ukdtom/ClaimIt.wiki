@@ -1,5 +1,7 @@
 Download the claimpms.sh file to your Mac or Linux machine from [Latest Releases](https://github.com/ukdtom/ClaimIt/releases/latest).
 
+Please read the whole page before you begin, including the notes at the bottom of the page, thanks.
+
 Open Terminal and then **cd** to the location of the file on your system.
 
 EG: If using a Mac and you downloaded the file to the Downloads folder, then use `cd Downloads` as shown in the image below.
