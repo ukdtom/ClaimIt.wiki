@@ -22,12 +22,12 @@ If for example, you had one device with an IP address of 192.168.1.22 and all ot
 
 ## Error Messages
 
-### 401
+## 401
 1. this usually means your server is already claimed, so see: https://support.plex.tv/articles/204281528-why-am-i-locked-out-of-server-settings-and-how-do-i-get-in/
 2. Your current IP address or the one of your PMS does not comply with the requirements outlined in IP Address or SubNet above. You should double check your IP address and if needed, reboot your modem/router etc.
 3. We failed to authenticate towards plex.tv - this generally means that your network is unable to successfully communicate with plex.tv or you have incorrectly entered your username or password. Check your IP address and if needed, reboot your modem/router etc.
 
-### 500
+## 500
 This means that your PMS had an internal error, and is most likely caused by:
 1. You edited your `Preferences.xml` file, but made an error doing so, so restore your backup of the file, and try again. (Remember to set the file and ownership permissions after editing the file)
 2. Bad PMS install, so reinstall
