@@ -10,7 +10,7 @@ Next, run the script file using:
 
 #### `./claimpms.sh`
 
-The following should appear in your Terminal window:
+The following should be shown in your Terminal window:
 
 ![](https://github.com/ukdtom/ClaimIt/blob/master/Wiki/Mac-Linux/actions.png)
 
