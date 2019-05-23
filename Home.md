@@ -20,4 +20,4 @@ Download the ClaimIt.exe file if your Plex Media Server is running on Windows. P
 
 ---
 
-**Note:** If your Plex Media Server (PMS) is **NOT** using a [Private Address Space](https://en.wikipedia.org/wiki/Private_network) IP Address, you must run this locally on the server and when prompted, use `127.0.0.1` as the IP Address
+**Note:** Please read the [Errors and troubleshooting](https://github.com/ukdtom/ClaimIt/wiki/Errors-and-Troubleshooting) page before continuing, thanks.
