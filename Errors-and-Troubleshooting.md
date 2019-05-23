@@ -6,7 +6,7 @@ In order to claim a Plex Media Server (PMS), both the server itself, as well as 
 
 This means, that both your PMS as well as the workstation or NAS it is running on, must have an IP Address within the following ranges.
 
-**RFC1918 specification for local LAN Addresses**
+**RFC1918 specification for local LAN (Private) Addresses**
 
 |Subnet Size|IP Address Range|Number Of Addresses|
 |---|---|---|
