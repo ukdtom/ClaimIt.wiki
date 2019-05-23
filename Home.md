@@ -14,6 +14,8 @@ Download the claimpms.sh script file if your Plex Media Server is running on a L
 
 Download the ClaimIt.exe file if your Plex Media Server is running on Windows. Please refer to the [How To Windows](https://github.com/ukdtom/ClaimIt/wiki/How-To-Windows) page for details on running the executable.
 
+---
+
 **The [Latest Releases](https://github.com/ukdtom/ClaimIt/releases/latest) are found here.**
 
 ---
