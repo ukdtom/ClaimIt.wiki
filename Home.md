@@ -8,7 +8,7 @@
 
 ***
 
-This is intended for people who install or update Plex Media Server, but are unable to claim it, or who are met with a message that states: "Looking for servers..."
+This program is intended for people who install or update Plex Media Server, but are unable to claim it, or who are met with a message that states: "Looking for servers..."
 
 Download the claimpms.sh script file if your Plex Media Server is running on a Linux or Mac based OS. Please refer to the [How To Linux, Mac](https://github.com/ukdtom/ClaimIt/wiki/How-To-Linux,-Mac) page for details on using the script.
 
