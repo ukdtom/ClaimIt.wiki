@@ -10,9 +10,17 @@
 
 This program is intended for people who install or update Plex Media Server, but are unable to claim it, or who are met with a message that states: "Looking for servers..."
 
+---
+
+**Mac, Linux**
+
 Download the claimpms.sh script file if your Plex Media Server is running on a Linux or Mac based OS. Please refer to the [How To Linux, Mac](https://github.com/ukdtom/ClaimIt/wiki/How-To-Linux,-Mac) page for details on using the script.
 
+**Windows**
+
 Download the ClaimIt.exe file if your Plex Media Server is running on Windows. Please refer to the [How To Windows](https://github.com/ukdtom/ClaimIt/wiki/How-To-Windows) page for details on running the executable.
+
+**NAS**
 
 You may use either the Mac, Linux script file or the Windows executable file to claim PMS running on your NAS. Just remember to enter the IP Address of the NAS and not your PC/Mac/Linux machine, when it is requested.
 
