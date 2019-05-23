@@ -31,6 +31,4 @@ After entering the required details, click on the ClaimIt button.
 
 **Note:** If running the Windows .exe, then the .Net 4.5 runtime is required. You may be prompted to install the .Net runtime before you are able to run the claimIt.exe file.
 
-**Note:** If you receive a 401 error message (as shown in the image above), this may be due to your server being already claimed.
-
-**Note:** If you recieve any other error message, then please see the [Errors and Troubleshooting](https://github.com/ukdtom/ClaimIt/wiki/Errors-and-Troubleshooting) page.
+**Note:** If you recieve any error messages, then please see the [Errors and Troubleshooting](https://github.com/ukdtom/ClaimIt/wiki/Errors-and-Troubleshooting) page.
