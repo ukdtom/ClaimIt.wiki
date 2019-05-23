@@ -30,7 +30,7 @@ If for example, you had one device with an IP address of 192.168.1.22 and all ot
 
 ### 401
 1. This usually means your server is already claimed, see: [why am I locked out of server settings and how do I get in](https://support.plex.tv/articles/204281528-why-am-i-locked-out-of-server-settings-and-how-do-i-get-in/)
-2. Your current IP address or the one of your PMS does not comply with the requirements outlined in IP Address or SubNet above. You should double check your IP address and if needed, Reboot the modem/router and everything connected to it, including any wireless devices.
+2. Your current PMS or workstation IP address does not comply with the requirements outlined in IP Address or SubNet above. You should double check your IP address and if needed, Reboot the modem/router and everything connected to it, including any wireless devices.
 3. We failed to authenticate towards plex.tv - this generally means that your network is unable to successfully communicate with plex.tv or you have incorrectly entered your username or password. Check your IP address and if needed, Reboot the modem/router and everything connected to it, including any wireless devices.
 
 ### 500
