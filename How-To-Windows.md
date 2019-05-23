@@ -1,4 +1,8 @@
-[Latest Releases](https://github.com/ukdtom/ClaimIt/releases/tag/V1.0.0.0)
+Download the claimpms.sh file to your Mac or Linux machine from Latest Releases.
+
+Please read the whole page before you begin, including the notes at the bottom of the page, thanks.
+
+---
 
 After downloading the ClaimIt.exe for Windows, locate the file on your system and then double click on it to open the program.
 
@@ -8,14 +12,16 @@ You should be greeted with a window as shown in the following image.
 
 To use the program type in the following details:
 
-1. plex.tv login name - enter your Plex account login name here.
-2. plex.tv password - enter your Plex account password here.
-3. plex.tv password repeated - re-enter your Plex account password here.
-4. IP address of your Plex Media Server - enter your Plex Media Server's IP address here.
+1. **plex.tv login name** - _enter your Plex account login name here_.
+2. **plex.tv password** - _enter your Plex account password here_.
+3. **plex.tv password repeated** - _re-enter your Plex account password here_.
+4. **IP address of your Plex Media Server** - _enter your Plex Media Server's IP address here_.
 
 After entering the required details, click on the ClaimIt button.
 
-**Note:** Your IP Address should look something like this 192.168.0.22. There is no need to add the Plex port number to the IP address EG: 192.168.0.22:32400.
+---
+
+**Note:** Your IP Address should look something like this `192.168.0.22`. There is no need to add the Plex port number to the IP address EG: `192.168.0.22:32400`.
 
 **Note:** If you are claiming PMS on a NAS, you must enter the IP Address of the NAS and not your PC IP Address.
 
