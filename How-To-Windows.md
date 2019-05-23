@@ -27,8 +27,6 @@ After entering the required details, click on the ClaimIt button.
 
 **Note:** If your Plex Media Server is on a remote machine, you should upload the file to the remote machine and use the local IP Address of the machine running PMS. When running the script directly on the remote PMS server itself, enter an IP address of `127.0.0.1`.
 
-**Note:** If running this on the PMS server itself, it is recommended that you use `127.0.0.1` as the IP address.
-
 **Note:** If running the Windows .exe, then the .Net 4.5 runtime is required. You may be prompted to install the .Net runtime before you are able to run the claimIt.exe file.
 
 **Note:** If you recieve any error messages, then please see the [Errors and Troubleshooting](https://github.com/ukdtom/ClaimIt/wiki/Errors-and-Troubleshooting) page.
