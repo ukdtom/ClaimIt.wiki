@@ -18,7 +18,6 @@ Download the claimpms.sh script file if your Plex Media Server is running on a L
 
 Download the ClaimIt.exe file if your Plex Media Server is running on Windows. Please refer to the [How To Windows](https://github.com/ukdtom/ClaimIt/wiki/How-To-Windows) page for details on running the executable.
 
+---
 
-#### **Note:**
-
-If your Plex Media Server (PMS) is **NOT** using a [Private Address Space](https://en.wikipedia.org/wiki/Private_network) IP Address, you must run this locally on the server and when prompted, use 127.0.0.1 as the IP Address
+**Note:** If your Plex Media Server (PMS) is **NOT** using a [Private Address Space](https://en.wikipedia.org/wiki/Private_network) IP Address, you must run this locally on the server and when prompted, use `127.0.0.1` as the IP Address
