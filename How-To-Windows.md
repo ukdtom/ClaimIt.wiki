@@ -1,4 +1,4 @@
-Download the claimIt.exe file to your Windows machine from Latest Releases.
+Download the claimIt.exe file to your Windows machine from [Latest Releases](https://github.com/ukdtom/ClaimIt/releases/latest).
 
 Please read the whole page before you begin, including the notes at the bottom of the page, thanks.
 
