@@ -46,8 +46,6 @@ If however, you see a message of some sort, then it may mean there was an error.
 
 **Note:** If you are using a Mac or Linux machine to claim PMS running on your NAS, then make sure you enter the IP Address for the NAS and not your Mac or Linux machine.
 
-**Note:** If you receive a 401 error message. This usually means that your server has already been claimed.
-
-**Note:** If you recieve any other error message, then please see the [Errors and Troubleshooting](https://github.com/ukdtom/ClaimIt/wiki/Errors-and-Troubleshooting) page.
+**Note:** If you recieve any error messages, then please see the [Errors and Troubleshooting](https://github.com/ukdtom/ClaimIt/wiki/Errors-and-Troubleshooting) page.
 
 **PMS** = Plex Media Server
