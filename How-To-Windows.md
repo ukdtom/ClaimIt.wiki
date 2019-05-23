@@ -1,4 +1,4 @@
-Download the claimpms.sh file to your Mac or Linux machine from Latest Releases.
+Download the claimIt.exe file to your Windows machine from Latest Releases.
 
 Please read the whole page before you begin, including the notes at the bottom of the page, thanks.
 
