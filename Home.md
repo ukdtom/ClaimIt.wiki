@@ -1,4 +1,4 @@
-# Welcome to the ClaimIt Wiki!
+## Welcome to the ClaimIt Wiki!
 [![GitHub issues](https://img.shields.io/github/issues/ukdtom/ClaimIt.svg?style=flat)](https://github.com/ukdtom/ClaimIt/issues)
 [![Release](https://img.shields.io/github/release/ukdtom/ClaimIt.svg?style=flat)](https://github.com/ukdtom/ClaimIt/releases/latest)
 [![Download latest release](https://img.shields.io/github/downloads/ukdtom/ClaimIt/latest/total.svg)](https://github.com/ukdtom/ClaimIt/releases/latest)
