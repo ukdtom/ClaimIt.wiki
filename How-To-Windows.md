@@ -6,7 +6,7 @@ Please read the whole page before you begin, including the notes at the bottom o
 
 After downloading the ClaimIt.exe file for Windows, locate the file on your system and then double click on it to open the program.
 
-You should be greeted with a window as shown in the following image.
+You should be greeted with a window as shown below.
 
 ![](https://github.com/ukdtom/ClaimIt/blob/master/Wiki/Windows/Claimit.exe.png)
 
