@@ -23,7 +23,7 @@ You may use either the Mac, Linux script file or the Windows executable file to 
 
 ---
 
-**The [Latest Releases](https://github.com/ukdtom/ClaimIt/releases/latest) are found here.**
+**The [Latest Releases](https://github.com/ukdtom/ClaimIt/releases/latest) may be found here.**
 
 ---
 
