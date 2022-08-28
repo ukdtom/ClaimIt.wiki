@@ -1,4 +1,4 @@
-ClaimIt Wiki
+# ClaimIt Help Wiki
 
 * [[Home|Home]]
 * [[ClaimIt Forum Page|ClaimIt-Forum-Page]]  
