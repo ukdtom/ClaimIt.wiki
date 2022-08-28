@@ -37,7 +37,7 @@ root@plex:/home/downloads#
 ```
 **Note:** _If running Ubuntu or Debian, type `bash claimpms.sh` instead of `./claimpms.sh`, since these two distro's have bash as their default shell._ 
 
-If using `bash claimpms.sh` fails, then as a last resort, you may need to change the first line of the script file so that the script file will use the **bash** shell by default.  
+If using `bash claimpms.sh` fails to run, then as a last resort, you may need to change the first line of the script file so that the script file will use the **bash** shell by default.  
   
 Open the Claimpms.sh file using a Linux based text editor and change the first line:  
 
