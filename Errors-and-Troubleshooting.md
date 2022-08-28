@@ -40,6 +40,26 @@ This means that your PMS had an internal error, and is most likely caused by:
 3. PMS can't access the internet. On the box itself, try `ping ping-test.net` and if that fails, either access to the internet or DNS isn't working on your PMS machine. Reboot the modem/router and everything connected to it, including any wireless devices, if the problem persists, check your network settings and equipment.
 4. Your DNS server is too slow, so try using `8.8.8.8`and/or `8.8.4.4` as your DNS server address.
 
+### 21: Syntax error
+If you are using Linux and your Linux distro is setup to use **bash** as the main shell, then you may see a similar message to this:
+```
+root@plex:/home/downloads# ./claimpms.sh
+./claimpms.sh: 21: Syntax error: "(" unexpected
+root@plex:/home/downloads#
+```
+Try using the command `bash claimit.sh` to run the file instead.  
+
+If that fails, then you may need to change the first line of the script file so that the script file will use the **bash** shell by default.  
+Open the ClaimIt.sh file using a text editor and change the first line:  
+
+**#!/bin/sh**  
+
+so that it reads:  
+
+**#!/bin/bash**
+
+Save the file and then try running it again using the command `./claimit.sh`
+
 ## General Networking
 
 If your network is unable to properly communicate with the WWW then you cannot expect PMS to function correctly. There are many facets to networking and having a working connection on one device is NOT an indicator of a fully working network connection.
