@@ -29,7 +29,7 @@ If for example, you had one device with an IP address of `192.168.1.22` and all 
 ## Error Messages
 
 ### 21: Syntax error
-If you are using Linux and your Linux distro is setup to use **bash** as the main shell, then you may see a similar message to this:
+If you are using Linux and your Linux distro is setup to use **bash** as the main shell, then you may see a similar message to this when you try to run the ClaimIt.sh file:
 ```
 root@plex:/home/downloads# ./claimpms.sh
 ./claimpms.sh: 21: Syntax error: "(" unexpected
