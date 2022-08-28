@@ -1,3 +1,3 @@
-To post comments or a question about ClaimIt, please use this [Plex Forum Thread](https://forums.plex.tv/t/rel-claimit/380847)
+To post comments or questions about ClaimIt, please use this [Plex Forum Thread](https://forums.plex.tv/t/rel-claimit/380847)
 
 Thanks.
