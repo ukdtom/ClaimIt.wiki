@@ -23,7 +23,7 @@ After entering the required details, click on the ClaimIt button.
 
 **Note:** Your IP Address should look something like this `192.168.0.22`. There is no need to add the Plex port number to the IP address EG: `192.168.0.22:32400`.
 
-**Note:** If you are claiming PMS on a NAS, you must enter the IP Address of the NAS and not your PC IP Address.
+**Note:** If you are claiming PMS on a NAS, you must enter the IP Address of the NAS and not your PC/Laptop IP Address.
 
 **Note:** If your Plex Media Server is on a remote machine, you should upload the file to the remote machine and use the local IP Address of the machine running PMS. When running the script directly on the remote PMS server itself, enter an IP address of `127.0.0.1`.
 
