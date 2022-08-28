@@ -10,9 +10,9 @@ This means, that both your Plex Media Server (PMS) as well as the workstation or
 
 |Subnet Size|IP Address Range|Number Of Addresses|
 |---|---|---|
-|24-bit block|10.0.0.0 -  to - 10.255.255.255|16,777,216|
-|20-bit block|172.16.0.0 - to - 172.31.255.255|1,048,576|
-|16-bit block|192.168.0.0 - to - 192.168.255.255|65,536|
+|24-bit block|**10.0.0.0** -  to - **10.255.255.255**|16,777,216|
+|20-bit block|**172.16.0.0** - to - **172.31.255.255**|1,048,576|
+|16-bit block|**192.168.0.0** - to - **192.168.255.255**|65,536|
 
 
 
