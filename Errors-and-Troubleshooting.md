@@ -38,7 +38,7 @@ root@plex:/home/downloads#
 Try using the command `bash claimit.sh` to run the file instead.  
 
 If that fails, then you may need to change the first line of the script file so that the script file will use the **bash** shell by default.  
-Open the ClaimIt.sh file using a text editor and change the first line:  
+Open the ClaimIt.sh file using a Linux based text editor and change the first line:  
 
 **#!/bin/sh**  
 
