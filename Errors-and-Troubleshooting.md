@@ -47,7 +47,7 @@ so that it reads:
 
 **#!/bin/bash**
 
-Save the file and then try running it again using the command `./claimpms.sh`
+Save the file and then try running it again using the command `./claimpms.sh` or `bash claimpms.sh`.
 
 **Note:** _Make sure you use a Linux based text editor when editing the Claimpms.sh file. Using other text editors may write incorrect line endings to the file which may prevent the file from being run in Linux._
 
