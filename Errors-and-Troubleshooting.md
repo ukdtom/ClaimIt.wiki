@@ -48,6 +48,8 @@ so that it reads:
 
 Save the file and then try running it again using the command `./claimit.sh`
 
+**Note:** _Make sure you use a Linux based text editor when editing the ClaimIt.sh file. Using other text editors may write incorrect line endings to the file which may prevent the file from being run in Linux._
+
 ### 401
 1. This usually means your server is already claimed, see: [why am I locked out of server settings and how do I get in](https://support.plex.tv/articles/204281528-why-am-i-locked-out-of-server-settings-and-how-do-i-get-in/)
 2. Your current PMS or workstation IP address does not comply with the requirements outlined in IP Address or Subnet above. You should double check your IP address and if needed, reboot the modem/router and everything connected to it, including any wireless devices.
