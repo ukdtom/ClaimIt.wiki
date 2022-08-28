@@ -29,7 +29,7 @@ If for example, you had one device with an IP address of `192.168.1.22` and all 
 ## Error Messages
 
 ### 21: Syntax error
-If you are using Linux and your Linux distro is setup to use **bash** as the main shell, then you may see a similar message to this when you try to run the ClaimIt.sh file:
+If you are using Linux and your Linux distro is setup to use **bash** as the main shell, then you may see a similar message to this when you try to run the Claimpms.sh file:
 ```
 root@plex:/home/downloads# ./claimpms.sh
 ./claimpms.sh: 21: Syntax error: "(" unexpected
@@ -38,7 +38,7 @@ root@plex:/home/downloads#
 Try using the command `bash claimit.sh` to run the file instead.  
 
 If that fails, then you may need to change the first line of the script file so that the script file will use the **bash** shell by default.  
-Open the ClaimIt.sh file using a Linux based text editor and change the first line:  
+Open the Claimpms.sh file using a Linux based text editor and change the first line:  
 
 **#!/bin/sh**  
 
@@ -46,9 +46,9 @@ so that it reads:
 
 **#!/bin/bash**
 
-Save the file and then try running it again using the command `./claimit.sh`
+Save the file and then try running it again using the command `./claimpms.sh`
 
-**Note:** _Make sure you use a Linux based text editor when editing the ClaimIt.sh file. Using other text editors may write incorrect line endings to the file which may prevent the file from being run in Linux._
+**Note:** _Make sure you use a Linux based text editor when editing the Claimpms.sh file. Using other text editors may write incorrect line endings to the file which may prevent the file from being run in Linux._
 
 ### 401
 1. This usually means your server is already claimed, see: [why am I locked out of server settings and how do I get in](https://support.plex.tv/articles/204281528-why-am-i-locked-out-of-server-settings-and-how-do-i-get-in/)
