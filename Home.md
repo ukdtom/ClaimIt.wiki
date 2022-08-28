@@ -27,4 +27,4 @@ You may use either the Mac, Linux script file or the Windows executable file to 
 
 ---
 
-**Note:** Please read the [Errors and Troubleshooting](https://github.com/ukdtom/ClaimIt/wiki/Errors-and-Troubleshooting) page before continuing, thanks.
+**Note:** _Please read the [Errors and Troubleshooting](https://github.com/ukdtom/ClaimIt/wiki/Errors-and-Troubleshooting) page before continuing, thanks._
