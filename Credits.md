@@ -5,4 +5,4 @@ The claimIt script and Windows .exe were written/programmed by:
 
 The Wiki was written by:
 
-* trumpy81, a Plex community member
+* Andy aka trumpy81
