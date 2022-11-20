@@ -70,7 +70,7 @@ The error message indicates three possibilities.
 1. You misspelled/mistyped your username/password  
 If you recently changed your password at Plex, then make sure you enter the updated password.
 2. You have a poor internet connection to plex.tv  
-Check and correct your internet connection. At least, reboot your modem/router.
+Check and correct your internet connection. At least, reboot your modem/router and all devices connected to it.
 3. Your server and/or machine IP address are NOT compliant with RFC1918  
 Make sure your network is compliant with RFC1918. [[See IP Address above|https://github.com/ukdtom/ClaimIt/wiki/Errors-and-Troubleshooting#ip-address]]
 
