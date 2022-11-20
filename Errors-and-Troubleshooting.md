@@ -63,6 +63,17 @@ This means that your PMS had an internal error, and is most likely caused by:
 3. PMS can't access the internet. On the box itself, try `ping ping-test.net` and if that fails, either access to the internet or DNS isn't working on your PMS machine. Reboot the modem/router and everything connected to it, including any wireless devices, if the problem persists, check your network settings and equipment.
 4. Your DNS server is too slow, so try using `8.8.8.8`and/or `8.8.4.4` as your DNS server address.
 
+### We failed to authenticate towards plex.tv
+
+The error message indicates three possibilities.
+
+1. You misspelled/mistyped your username/password  
+If you recently changed your password at Plex, then make sure you enter the updated password.
+2. You have a poor internet connection to plex.tv  
+Check and correct your internet connection
+3. Your server and/or machine IP address are NOT compliant with RFC1918  
+Make sure your network is compliant with RFC1918
+
 ## General Networking
 
 If your network is unable to properly communicate with the WWW then you cannot expect PMS to function correctly. There are many facets to networking and having a working connection on one device is NOT an indicator of a fully working network connection.
