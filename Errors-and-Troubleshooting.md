@@ -54,7 +54,6 @@ Save the file and then try running it again using the command `./claimpms.sh` or
 ### 401
 1. This usually means your server is already claimed, see: [why am I locked out of server settings and how do I get in](https://support.plex.tv/articles/204281528-why-am-i-locked-out-of-server-settings-and-how-do-i-get-in/)
 2. Your current PMS or workstation IP address does not comply with the requirements outlined in IP Address or Subnet above. You should double check your IP address and if needed, reboot the modem/router and everything connected to it, including any wireless devices.
-3. We failed to authenticate towards plex.tv - this generally means that your network is unable to successfully communicate with plex.tv or you have incorrectly entered your username or password. Check your IP address and if needed, reboot the modem/router and everything connected to it, including any wireless devices.
 
 ### 500
 This means that your PMS had an internal error, and is most likely caused by:
