@@ -1,4 +1,4 @@
-**Note: The ClaimIt project currently supports IPv4 addresses only!**
+**Note: _The ClaimIt project currently supports IPv4 addresses only!_**
 
 ## IP Address
 
