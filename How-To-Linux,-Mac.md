@@ -6,7 +6,7 @@ Please read the whole page before you begin, including the notes at the bottom o
 
 Open Terminal and then **cd** to the location of the file on your system.
 
-EG: If using a Mac and you downloaded the file to the Downloads folder, then use `cd Downloads` as shown in the image below.
+E.G.: If using a Mac and you downloaded the file to the Downloads folder, then use `cd Downloads` as shown in the image below.
 
 Then enter the following command:
 
@@ -38,12 +38,12 @@ If however, you see a message of some sort, then it may mean there was an error.
 
 **Note:** If running **Ubuntu** or **Debian**, type `bash claimpms.sh` instead of `./claimpms.sh`, since these two distro's have bash as their default shell.
 
-**Note:** Your IP Address should look something like this `192.168.0.22`. There is no need to add the Plex port number to the IP address. EG: `192.168.0.22:32400`.
+**Note:** Your IP Address should look something like this `192.168.0.22`. There is no need to add the Plex port number to the IP address. E.G.: `192.168.0.22:32400`.
 
 **Note:** If your Plex Media Server is on a remote machine, you should upload the file to the remote machine and use the local IP Address of the machine running PMS. When running the script directly on the remote PMS server itself, enter an IP address of `127.0.0.1`.
 
 **Note:** If you are using a Mac or Linux machine to claim PMS running on your NAS, then make sure you enter the IP Address for the NAS and not your Mac or Linux machine.
 
-**Note:** If you recieve any error messages, then please see the [Errors and Troubleshooting](https://github.com/ukdtom/ClaimIt/wiki/Errors-and-Troubleshooting) page.
+**Note:** If you receive any error messages, then please see the [Errors and Troubleshooting](https://github.com/ukdtom/ClaimIt/wiki/Errors-and-Troubleshooting) page.
 
 **PMS** = Plex Media Server
