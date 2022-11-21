@@ -67,7 +67,9 @@ This means that your PMS had an internal error, and is most likely caused by:
 The error message indicates three possibilities.
 
 1. You misspelled/mistyped your username/password  
-If you recently changed your password at Plex, then make sure you enter the updated password.
+If you recently changed your password at Plex, then make sure you enter the updated password.  
+If using extended characters in your password, the release version does not URL encode them :(  
+Try using this branch: https://github.com/ukdtom/ClaimIt/tree/passencode-fix/linux instead.
 2. You have a poor internet connection to plex.tv  
 Check and correct your internet connection. At least, reboot your modem/router and all devices connected to it.
 3. Your server and/or machine IP address are NOT compliant with RFC1918  
