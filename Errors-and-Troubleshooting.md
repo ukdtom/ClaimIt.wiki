@@ -20,7 +20,7 @@ If your IP Address does not fall within the above address ranges, or you are run
 
 ### **Subnet**
 
-In general, if you access your router settings using EG: `192.168.0.1`, then all devices in your network must have an IP Address that starts with `192.168.0.x`, where x is a different number for each device.
+In general, if you access your router settings using E.G.: `192.168.0.1`, then all devices in your network must have an IP Address that starts with `192.168.0.x`, where x is a different number for each device.
 
 If all of your devices start with the same IP address, then it means that all of your devices are on the same subnet.
 
